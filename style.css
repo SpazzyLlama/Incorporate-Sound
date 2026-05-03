@@ -1,0 +1,44 @@
+/* Background and font settings for the page */
+body {
+    background-color: #1a1a2e;
+    font-family: Arial, sans-serif;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Flexbox container to align images and button horizontally */
+.container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Kirby GIFs are hidden initially; the glow effect has been removed */
+.dance-gif {
+    width: 200px;
+    visibility: hidden;
+    border-radius: 8px;
+}
+
+/* Button styling for a clean, professional look */
+button {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #e94560;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+/* Simple color shift on hover for better UX */
+button:hover {
+    background-color: #c73e56;
+}

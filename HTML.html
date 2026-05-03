@@ -1,0 +1,32 @@
+<!-- Name: Nathan Silva -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sound and Animation Page</title>
+    <!-- Linking to the separate CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Buttercup Station</h1>
+
+    <div class="container">
+        <!-- Left Kirby GIF -->
+        <img src="giphy.gif" id="leftGif" class="dance-gif" alt="Kirby dancing left">
+        
+        <!-- Button uses onclick to trigger the JavaScript function -->
+        <button onclick="togglePlayback()">Play Music</button>
+        
+        <!-- Right Kirby GIF -->
+        <img src="giphy.gif" id="rightGif" class="dance-gif" alt="Kirby dancing right">
+    </div>
+
+    <!-- Audio element using the ringtone file provided -->
+    <audio id="bgMusic" src="ButterCup Ringtone.mp4"></audio>
+
+    <!-- Linking to the separate JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
